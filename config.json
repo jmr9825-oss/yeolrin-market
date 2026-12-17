@@ -1,21 +1,39 @@
 {
   "office": {
-    "name": "",
-    "ceo": "",
-    "position": "대표 공인중개사",
-    "phone": "",
-    "mobile": "",
-    "regNo": "",
-    "bizNo": "",
-    "address": "",
-    "kakao": "",
+    "name": "열린공인중개사사무소",
+    "ceo": "정문량",
+    "position": "소장",
+    "phone": "051-556-0555",
+    "mobile": "010-9978-2357",
+    "regNo": "가-06-4059",
+    "bizNo": "607-18-38184",
+    "address": "부산 동래구 명륜로75번길 31,나동상가19호20호",
+    "kakao": "https://open.kakao.com/o/szbtoT7c",
     "slogan": "",
     "callMobile": true,
-    "logo": "",
-    "photo": ""
+    "logo": "KakaoTalk_20261216_222555568.jpg",
+    "photo": "KakaoTalk_20261120_202601061.jpg"
   },
-  "area": "",
+  "area": "동래구 수안동",
   "color": "#1f5fd1",
-  "regions": [],
-  "groups": []
+  "regions": [
+    {
+      "code": "26260",
+      "name": "부산 동래구"
+    }
+  ],
+  "groups": [
+    {
+      "name": "동래구",
+      "code": "26260"
+    }
+  ],
+  "news": {
+    "extra": [
+      "수안역",
+      "동래역",
+      "동래롯데캐슬시그니처",
+      "온천천"
+    ]
+  }
 }
